@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "updatedAt": "2026-12-27",
   "cards": [
     {
@@ -11,6 +11,21 @@
       "id": "card-minimal-stone",
       "name": "Minimal Stone",
       "path": "assets/cards/minimal-stone.jpg"
+    },
+    {
+      "id": "card-scenery-alpine",
+      "name": "Alpine Mist BG",
+      "path": "assets/samples/scenery-alpine.jpg"
+    },
+    {
+      "id": "card-scenery-sunset",
+      "name": "Golden Dusk BG",
+      "path": "assets/samples/scenery-sunset.jpg"
+    },
+    {
+      "id": "card-scenery-coast",
+      "name": "Coastal Horizon BG",
+      "path": "assets/samples/scenery-coast.jpg"
     },
     {
       "id": "card-pixel-wall",
@@ -53,6 +68,21 @@
       "id": "sample-vending",
       "label": "Alley Night",
       "path": "assets/posters/anime-poster-3.jpg"
+    },
+    {
+      "id": "sample-scenery-alpine",
+      "label": "Alpine Mist",
+      "path": "assets/samples/scenery-alpine.jpg"
+    },
+    {
+      "id": "sample-scenery-sunset",
+      "label": "Golden Dusk",
+      "path": "assets/samples/scenery-sunset.jpg"
+    },
+    {
+      "id": "sample-scenery-coast",
+      "label": "Coastal Horizon",
+      "path": "assets/samples/scenery-coast.jpg"
     }
   ],
   "assets": [
