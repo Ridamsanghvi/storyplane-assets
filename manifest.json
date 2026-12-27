@@ -1,0 +1,509 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27",
+  "cards": [
+    {
+      "id": "card-denim-jeans",
+      "name": "Denim Jeans",
+      "path": "assets/cards/denim-jeans.jpg"
+    },
+    {
+      "id": "card-minimal-stone",
+      "name": "Minimal Stone",
+      "path": "assets/cards/minimal-stone.jpg"
+    },
+    {
+      "id": "card-pixel-wall",
+      "name": "Pixel Collage",
+      "path": "assets/cards/dl-pixel-collage-wall.jpg"
+    },
+    {
+      "id": "card-aura-1111",
+      "name": "Aura 1111",
+      "path": "assets/cards/dl-aura-1111.jpg"
+    },
+    {
+      "id": "card-topo-green",
+      "name": "Green Topo",
+      "path": "assets/cards/dl-topo-green.jpg"
+    }
+  ],
+  "samples": [
+    {
+      "id": "sample-party",
+      "label": "Flash Room",
+      "path": "assets/samples/sample-party.jpg"
+    },
+    {
+      "id": "sample-street",
+      "label": "Wet Street",
+      "path": "assets/samples/sample-street.jpg"
+    },
+    {
+      "id": "sample-poster",
+      "label": "Anime Train",
+      "path": "assets/posters/anime-poster-1.jpg"
+    },
+    {
+      "id": "sample-cyber",
+      "label": "Cyber CRT",
+      "path": "assets/posters/anime-poster-2.jpg"
+    },
+    {
+      "id": "sample-vending",
+      "label": "Alley Night",
+      "path": "assets/posters/anime-poster-3.jpg"
+    }
+  ],
+  "assets": [
+    {
+      "id": "chrome-chain",
+      "name": "Lo-Fi Chrome Chain",
+      "category": "y2k",
+      "path": "assets/stickers/chrome-chain.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 960,
+      "description": "Heavy 2000s silver metallic chain"
+    },
+    {
+      "id": "chrome-star",
+      "name": "Y2K Chrome Star",
+      "category": "y2k",
+      "path": "assets/stickers/chrome-star.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 210,
+      "description": "Liquid-metal 4-point cyber star"
+    },
+    {
+      "id": "disco-ball",
+      "name": "Mirror Disco Ball",
+      "category": "y2k",
+      "path": "assets/stickers/disco-ball.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 340,
+      "description": "2000s mirrored club disco ball"
+    },
+    {
+      "id": "lofi-player",
+      "name": "Lo-Fi Audio Deck",
+      "category": "y2k",
+      "path": "assets/stickers/lofi-player.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 560,
+      "description": "Retro brushed-metal audio player"
+    },
+    {
+      "id": "chrome-cd",
+      "name": "Holographic CD-R",
+      "category": "y2k",
+      "path": "assets/stickers/chrome-cd.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 340,
+      "description": "2000s iridescent blank optical disc"
+    },
+    {
+      "id": "chrome-headphones",
+      "name": "Chrome Headphones",
+      "category": "y2k",
+      "path": "assets/stickers/chrome-headphones.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 360,
+      "description": "Liquid-metal wired studio headphones"
+    },
+    {
+      "id": "dl-pixel-music",
+      "name": "Pixel Wave Disc",
+      "category": "y2k",
+      "path": "assets/stickers/dl-pixel-music.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 220,
+      "description": "Pixel green audio badge"
+    },
+    {
+      "id": "dl-pixel-dvd",
+      "name": "Pixel DVD Video",
+      "category": "y2k",
+      "path": "assets/stickers/dl-pixel-dvd.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 290,
+      "description": "Retro pixel DVD Video emblem"
+    },
+    {
+      "id": "dl-chrome-swag",
+      "name": "Chrome #SWAG",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-swag.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 420,
+      "description": "3D metallic chrome typography"
+    },
+    {
+      "id": "dl-halftone-headphones",
+      "name": "Halftone Cans",
+      "category": "y2k",
+      "path": "assets/stickers/dl-halftone-headphones.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 300,
+      "description": "Halftone headphones with red stars"
+    },
+    {
+      "id": "dl-bill-100",
+      "name": "Crumpled 100 Bill",
+      "category": "y2k",
+      "path": "assets/stickers/dl-bill-100.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 440,
+      "description": "Crumpled currency collage cutout"
+    },
+    {
+      "id": "dl-money-bag",
+      "name": "Halftone Bag",
+      "category": "y2k",
+      "path": "assets/stickers/dl-money-bag.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 280,
+      "description": "Halftone coral-backed bag sticker"
+    },
+    {
+      "id": "dl-crushed-can",
+      "name": "Crushed Soda Can",
+      "category": "y2k",
+      "path": "assets/stickers/dl-crushed-can.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 320,
+      "description": "Crushed silver soda can cutout"
+    },
+    {
+      "id": "dl-chrome-heart",
+      "name": "Chrome Heart",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-heart.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 210,
+      "description": "Liquid chrome heart"
+    },
+    {
+      "id": "dl-chrome-saturn",
+      "name": "Chrome Saturn",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-saturn.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 280,
+      "description": "Y2K chrome ringed planet"
+    },
+    {
+      "id": "dl-chrome-ring-star",
+      "name": "Orbit Star",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-ring-star.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 230,
+      "description": "Chrome star inside orbit ring"
+    },
+    {
+      "id": "dl-chrome-cyber-ring",
+      "name": "Cyber Emblem",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-cyber-ring.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 250,
+      "description": "Interlocked chrome Y2K ring"
+    },
+    {
+      "id": "dl-chrome-holo-loop",
+      "name": "Holo Ribbon",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-holo-loop.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 230,
+      "description": "Iridescent chrome infinity knot"
+    },
+    {
+      "id": "dl-chrome-star-3d",
+      "name": "3D Chrome Star",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-star-3d.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 210,
+      "description": "Puffy 3D chrome 5-point star"
+    },
+    {
+      "id": "dl-chrome-twin-stars",
+      "name": "Twin Spikes",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-twin-stars.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 210,
+      "description": "Stacked chrome 4-point stars"
+    },
+    {
+      "id": "dl-chrome-star-outline",
+      "name": "Star Outline",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-star-outline.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 190,
+      "description": "Hollow metallic star outline"
+    },
+    {
+      "id": "dl-chrome-orbit-duo",
+      "name": "Swirl Duo",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-orbit-duo.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 210,
+      "description": "S-curve twin chrome stars"
+    },
+    {
+      "id": "dl-chrome-spark-thin",
+      "name": "Wire Sparkle",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-spark-thin.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 200,
+      "description": "Thin-line chrome sparkle"
+    },
+    {
+      "id": "dl-chrome-spark-trio",
+      "name": "Sparkle Trio",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-spark-trio.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 220,
+      "description": "Cluster of three chrome stars"
+    },
+    {
+      "id": "dl-chrome-spark-pair",
+      "name": "Dual Sparks",
+      "category": "y2k",
+      "path": "assets/stickers/dl-chrome-spark-pair.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 230,
+      "description": "Large and small chrome sparkles"
+    },
+    {
+      "id": "spotlight-top",
+      "name": "Bouncer Top Lights",
+      "category": "light",
+      "path": "assets/stickers/spotlight-top.png",
+      "defaultBlend": "screen",
+      "defaultWidth": 1080,
+      "defaultY": 520,
+      "description": "Overhead bouncer spotlight cones"
+    },
+    {
+      "id": "lights-prism-bokeh",
+      "name": "Prism Bokeh Beams",
+      "category": "light",
+      "path": "assets/stickers/lights-prism-bokeh.png",
+      "defaultBlend": "screen",
+      "defaultWidth": 1080,
+      "defaultY": 760,
+      "description": "Soft diagonal light beams & glass bokeh rings"
+    },
+    {
+      "id": "lights-pink-halo",
+      "name": "Soft Pink Rim Halo",
+      "category": "light",
+      "path": "assets/stickers/lights-pink-halo.png",
+      "defaultBlend": "screen",
+      "defaultWidth": 1080,
+      "defaultY": 820,
+      "description": "Dreamy light pink edge glow for portraits"
+    },
+    {
+      "id": "lights-flash-glare",
+      "name": "Flash Lens Glare",
+      "category": "light",
+      "path": "assets/stickers/lights-flash-glare.png",
+      "defaultBlend": "screen",
+      "defaultWidth": 820,
+      "defaultY": 540,
+      "description": "Anamorphic horizontal 2000s flash flare"
+    },
+    {
+      "id": "spotify-ig-top",
+      "name": "Spotify IG Square Frame",
+      "category": "spotify",
+      "path": "assets/stickers/spotify-ig-top.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 820,
+      "defaultY": 270,
+      "description": "Top dark glass bar with square Instagram Music slot & glowing lines"
+    },
+    {
+      "id": "spotify-ig-pink",
+      "name": "Spotify Blush Square Frame",
+      "category": "spotify",
+      "path": "assets/stickers/spotify-ig-pink.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 820,
+      "defaultY": 270,
+      "description": "Pastel blush glass player with glowing straight lines & square IG slot"
+    },
+    {
+      "id": "spotify-ig-silver",
+      "name": "Spotify Clear Frosted Frame",
+      "category": "spotify",
+      "path": "assets/stickers/spotify-ig-silver.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 820,
+      "defaultY": 270,
+      "description": "Translucent ice-glass player frame ready for IG square music sticker"
+    },
+    {
+      "id": "spotify-glow-lines",
+      "name": "Spotify Minimal Lines",
+      "category": "spotify",
+      "path": "assets/stickers/spotify-glow-lines.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 820,
+      "defaultY": 270,
+      "description": "Floating square brackets + straight low-key glowing bars (no heavy box)"
+    },
+    {
+      "id": "pink-satin-bow",
+      "name": "Pink Satin Bow",
+      "category": "denim",
+      "path": "assets/stickers/pink-satin-bow.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 300,
+      "description": "Baby-pink silk bow for denim & minimal spreads"
+    },
+    {
+      "id": "pink-chrome-heart",
+      "name": "Pink Chrome Heart",
+      "category": "denim",
+      "path": "assets/stickers/pink-chrome-heart.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 230,
+      "description": "Glossy light-pink 3D chrome heart"
+    },
+    {
+      "id": "pink-stitch-patch",
+      "name": "Pink Stitch Patch",
+      "category": "denim",
+      "path": "assets/stickers/pink-stitch-patch.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 240,
+      "description": "Soft pink embroidered denim heart patch"
+    },
+    {
+      "id": "pink-sparkle-cluster",
+      "name": "Pink Sparkle Trio",
+      "category": "denim",
+      "path": "assets/stickers/pink-sparkle-cluster.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 220,
+      "description": "Pastel pink 4-point sparkle stars"
+    },
+    {
+      "id": "sticker-2026-chrome",
+      "name": "2026 Chrome Badge",
+      "category": "badges",
+      "path": "assets/stickers/sticker-2026-chrome.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 420,
+      "description": "Metallic liquid chrome 2026 stamp"
+    },
+    {
+      "id": "sticker-2026-pink",
+      "name": "2026 Pink Bubble",
+      "category": "badges",
+      "path": "assets/stickers/sticker-2026-pink.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 360,
+      "description": "Glossy light pink 2026 pill badge"
+    },
+    {
+      "id": "sticker-2026-pixel",
+      "name": "2026 Pixel Stamp",
+      "category": "badges",
+      "path": "assets/stickers/sticker-2026-pixel.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 380,
+      "description": "Crisp Y2K pixel 2026 badge"
+    },
+    {
+      "id": "sticker-class-26",
+      "name": "Class of '26",
+      "category": "badges",
+      "path": "assets/stickers/sticker-class-26.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 420,
+      "description": "Clean varsity Class of '26 tag"
+    },
+    {
+      "id": "minimal-washi-tape",
+      "name": "Masking Washi Tape",
+      "category": "minimal",
+      "path": "assets/stickers/minimal-washi-tape.png",
+      "defaultBlend": "source-over",
+      "defaultWidth": 320,
+      "description": "Translucent matte paper tape strip for minimal layouts"
+    },
+    {
+      "id": "anime-poster-1",
+      "name": "Rain Train Poster",
+      "category": "poster",
+      "path": "assets/posters/anime-poster-1.jpg",
+      "defaultBlend": "source-over",
+      "defaultWidth": 420,
+      "description": "Retro 2000s lo-fi commuter anime print"
+    },
+    {
+      "id": "anime-poster-2",
+      "name": "Cyber Wing Poster",
+      "category": "poster",
+      "path": "assets/posters/anime-poster-2.jpg",
+      "defaultBlend": "source-over",
+      "defaultWidth": 420,
+      "description": "Y2K silver cyber-angel CRT poster"
+    },
+    {
+      "id": "anime-poster-3",
+      "name": "Vending Alley Poster",
+      "category": "poster",
+      "path": "assets/posters/anime-poster-3.jpg",
+      "defaultBlend": "source-over",
+      "defaultWidth": 420,
+      "description": "Midnight vending machines anime print"
+    },
+    {
+      "id": "dl-y2k-2000",
+      "name": "2000 & Beyond Poster",
+      "category": "poster",
+      "path": "assets/posters/dl-y2k-2000.jpg",
+      "defaultBlend": "source-over",
+      "defaultWidth": 420,
+      "description": "Y2K floating iridescent CDs print"
+    },
+    {
+      "id": "dl-jewel-case-cd",
+      "name": "Jewel Case CD",
+      "category": "poster",
+      "path": "assets/posters/dl-jewel-case-cd.jpg",
+      "defaultBlend": "source-over",
+      "defaultWidth": 420,
+      "description": "Clear CD jewel case graphic"
+    },
+    {
+      "id": "dl-digicam-frame",
+      "name": "Barbed Digicams",
+      "category": "poster",
+      "path": "assets/posters/dl-digicam-frame.jpg",
+      "defaultBlend": "source-over",
+      "defaultWidth": 440,
+      "description": "Dual silver digicam barbed-wire frame"
+    },
+    {
+      "id": "dl-social-cam",
+      "name": "Post Hand Cam",
+      "category": "poster",
+      "path": "assets/posters/dl-social-cam.jpg",
+      "defaultBlend": "source-over",
+      "defaultWidth": 440,
+      "description": "Tilted feed card with halftone camera"
+    }
+  ]
+}
