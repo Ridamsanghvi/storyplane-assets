@@ -1,7 +1,12 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "updatedAt": "2026-12-27",
   "cards": [
+    {
+      "id": "card-great-wave",
+      "name": "Great Wave 1831",
+      "path": "assets/cards/great-wave-1831.jpg"
+    },
     {
       "id": "card-denim-jeans",
       "name": "Denim Jeans",
@@ -534,6 +539,89 @@
       "defaultBlend": "source-over",
       "defaultWidth": 440,
       "description": "Tilted feed card with halftone camera"
+    }
+  ],
+  "pfpAddons": [
+    {
+      "id": "pfp-cap-racing",
+      "name": "Racing Cap 01",
+      "group": "caps",
+      "path": "assets/pfp/pfp-cap-racing.png",
+      "defaultX": 540,
+      "defaultY": 248,
+      "defaultWidth": 370
+    },
+    {
+      "id": "pfp-cap-black",
+      "name": "Star Black Cap",
+      "group": "caps",
+      "path": "assets/pfp/pfp-cap-black.png",
+      "defaultX": 540,
+      "defaultY": 248,
+      "defaultWidth": 370
+    },
+    {
+      "id": "pfp-cap-pink",
+      "name": "Pink Star Cap",
+      "group": "caps",
+      "path": "assets/pfp/pfp-cap-pink.png",
+      "defaultX": 540,
+      "defaultY": 248,
+      "defaultWidth": 370
+    },
+    {
+      "id": "pfp-cap-beanie",
+      "name": "Ribbed Beanie",
+      "group": "caps",
+      "path": "assets/pfp/pfp-cap-beanie.png",
+      "defaultX": 540,
+      "defaultY": 235,
+      "defaultWidth": 355
+    },
+    {
+      "id": "pfp-ears-cat",
+      "name": "Cat Ears",
+      "group": "ears",
+      "path": "assets/pfp/pfp-ears-cat.png",
+      "defaultX": 540,
+      "defaultY": 225,
+      "defaultWidth": 380
+    },
+    {
+      "id": "pfp-shades-pixel",
+      "name": "Pixel Shades",
+      "group": "eyewear",
+      "path": "assets/pfp/pfp-shades-pixel.png",
+      "defaultX": 540,
+      "defaultY": 380,
+      "defaultWidth": 290
+    },
+    {
+      "id": "pfp-halo-ring",
+      "name": "Chrome Halo",
+      "group": "halos",
+      "path": "assets/pfp/pfp-halo-ring.png",
+      "defaultX": 540,
+      "defaultY": 165,
+      "defaultWidth": 340
+    },
+    {
+      "id": "pfp-kitten-blush",
+      "name": "Blush Kitten",
+      "group": "animals",
+      "path": "assets/pfp/pfp-kitten-blush.png",
+      "defaultX": 540,
+      "defaultY": 520,
+      "defaultWidth": 360
+    },
+    {
+      "id": "pfp-tower-lattice",
+      "name": "Night Radio Tower",
+      "group": "towers",
+      "path": "assets/pfp/pfp-tower-lattice.png",
+      "defaultX": 820,
+      "defaultY": 560,
+      "defaultWidth": 280
     }
   ]
 }
